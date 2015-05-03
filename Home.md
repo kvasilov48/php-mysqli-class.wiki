@@ -15,7 +15,7 @@ PHP 5.3 + MySQLi  is required.
 To use this class, import it to your project
 
 
-```
+```php
 <?php
 
 require_once 'class.database.php' ;
